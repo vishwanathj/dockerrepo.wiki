@@ -1,0 +1,1 @@
+1. docker create -it --name ansible vishwanathj/ansible
